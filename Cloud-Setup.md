@@ -9,7 +9,7 @@ Alle notwendigen Konfigurationen finden sich in der Datei [manifest.yml](https:/
 * # instanzen
 * Pfad der zu installierenden Datei
 
-* müssen beim Deployment auf andere Umgebungen geändert werden
+(*) müssen beim Deployment auf andere Umgebungen geändert werden
 
 Folgende Schritte müssen durchgeführt werden, um ein Deployment von der Konsole aus durchzuführen:
 * Installation von node.js, grunt, etc. (an anderer Stelle noch zu beschreiben)
