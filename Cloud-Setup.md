@@ -1,5 +1,5 @@
 # Cloud-Foundry
-Das Projekt ist für das Deployment in eine [Cloud Foundry](https://www.cloudfoundry.org/) (CF) Umgeung forbereitet. Die Konfiguration bezieht sich auf die [CF Umgebung der Swisscom](https://developer.swisscom.com).
+Das Projekt ist für das Deployment in eine [Cloud Foundry](https://www.cloudfoundry.org/) (CF) Umgebung vorbereitet. Die Konfiguration bezieht sich auf die [CF Umgebung der Swisscom](https://developer.swisscom.com).
 
 Alle notwendigen Konfigurationen finden sich in der Datei [manifest.yml](https://github.com/OpenOlitor/openolitor-client/blob/master/manifest.yml). Es handelt sich um:
 * host*
@@ -19,4 +19,4 @@ Folgende Schritte müssen durchgeführt werden, um ein Deployment von der Konsol
 * Fertig :)
 
 
-In Zukuft können hier Anleitungen weiterer Cloud-Plattformen hinzu kommen.
+In Zukunft können hier Anleitungen weiterer Cloud-Plattformen hinzu kommen.
