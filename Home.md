@@ -3,9 +3,9 @@ Auf diesem Wiki finden sich alle technischen Informationen zum **OpenOlitor-Clie
 ## Getting Started
 * Checkout GIT project
 * Install npm
-* Install grunt: npm install -g grunt-cli
-* Install project dependencies: npm install
-* Run the client: grunt serve
+* Install grunt: ``npm install -g grunt-cli``
+* Install project dependencies: ``npm install``
+* Run the client: ``grunt serve``
 
 
 
